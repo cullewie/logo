@@ -36,7 +36,7 @@ Zemin siyah: `#000000`. Her renk koyudan açığa dört tonla geçer.
 
 | Dosya | Boyut | Oran |
 |---|---|---|
-| `kilit/kilit-*` | 1920 × 1080 | Büyük logonun yüksekliği 1080 / φ² = 412,5 px. Üstünde 412,5 px, altında 255 px boşluk var. |
+| `kilit/kilit-*` | 1920 × 1080 | Logolar ekranın altın noktası çevresine altın açıyla (137,5°) dizilir ve dışa doğru büyür. |
 | `masaustu/ufak-doseme-*` | 1920 × 1080 | Hücre 60 px, logo 60 / φ = 37 px. Her satır 37 px kayar. |
 | `masaustu/altin-dikdortgen-*` | 1920 × 1080 | Altın dikdörtgen karelere bölünür. Her kare bir öncekinin 1 / φ katıdır. |
 | `masaustu/ucgen-*` | 1920 × 1080 | Üçgenler yukarı ve aşağı bakarak iç içe geçer. Logo, satır yüksekliğinin 1 / √φ katıdır. |
