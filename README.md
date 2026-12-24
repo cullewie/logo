@@ -28,6 +28,8 @@ Zemin siyah: `#000000`. Her renk koyudan açığa dört tonla geçer.
 | Su yeşili | `#0A1F1A` | `#2F6F5C` | `#6FCBAB` | `#9BE6CA` |
 | Koyu yeşil | `#03120B` | `#08351F` | `#0F5C38` | `#1C7A4B` |
 
+`masaustu/ucgen-turuncu.png` ara tonlarda daha koyudur: `#5E2800` ve `#D05800`. En açık tonu yine `#FE6B00`.
+
 ## Altın oran
 
 φ = 1,618
