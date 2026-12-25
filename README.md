@@ -1,25 +1,22 @@
-# cullewie logo
+<p align="center"><img src="img/banner.webp" width="840" alt="cullewie"></p>
 
-![cullewie logo](profil/profil-turuncu.png)
+cullewie logosu ve bu logoyla hazırlanmış duvar kağıtları, kilit ekranları ve profil resimleri. [cullewie's apps](https://github.com/cullewie/cullewie-s-apps) temaları bu resimleri kullanır.
 
-## Çizim
+## Duvar kağıtları
 
-Logo iki parçadan oluşur: üstte F, altta V. İki parça birlikte aşağı bakan bir üçgen verir.
+<p align="center"><img src="img/masaustu.webp" width="824" alt="Beş duvar kağıdı, dört renkte"></p>
 
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 16 73.5 74" fill="#FE6B00">
-  <path d="M8 16 L78.9 16 L53.41 28 L28 28 L33.39 37.43 L22.4 42.6 Z"/>
-  <path d="M81.5 28 L48 90 L28.1 53.2 L39.36 47.88 L48 63 L63.02 36.72 Z"/>
-</svg>
-```
+Soldan sağa: `ucgen`, `ufak-doseme`, `altin-dikdortgen`, `buyuk-logo`, `buyuklu-kucuklu`. Hepsi 1920 × 1080, [`masaustu/`](masaustu) klasöründe.
 
-- Ölçü: 73,5 × 74 birim (96 × 96 birimlik karoda)
-- Köşeler keskin, kenar çizgisi yok
-- Kaynak: [cullewie-s-progress](https://github.com/cullewie/cullewie-s-progress), `src/Scripts/App/web/index.html`, `FV`
+## Kilit ekranı ve profil resmi
+
+<p align="center"><img src="img/kilit-profil.webp" width="532" alt="Kilit ekranları ve profil resimleri, dört renkte"></p>
+
+Kilit ekranları 1920 × 1080, [`kilit/`](kilit) klasöründe. Profil resimleri 1080 × 1080, [`profil/`](profil) klasöründe.
 
 ## Renkler
 
-Zemin siyah: `#000000`. Her renk koyudan açığa dört tonla geçer.
+Zemin siyahtır: `#000000`. Her renk koyudan açığa dört tonla geçer.
 
 | Renk | Koyu | Orta koyu | Ana | Açık |
 |---|---|---|---|---|
@@ -28,18 +25,27 @@ Zemin siyah: `#000000`. Her renk koyudan açığa dört tonla geçer.
 | Su yeşili | `#0A1F1A` | `#2F6F5C` | `#6FCBAB` | `#9BE6CA` |
 | Koyu yeşil | `#03120B` | `#08351F` | `#0F5C38` | `#1C7A4B` |
 
-`masaustu/ucgen-turuncu.png` ara tonlarda daha koyudur: `#5E2800` ve `#D05800`. En açık tonu yine `#FE6B00`.
+`ucgen-turuncu.png` ara tonlarda daha koyudur: `#5E2800` ve `#D05800`.
 
-## Altın oran
+## Çizim
 
-φ = 1,618
+Logo iki parçadır: üstte F, altta V. İkisi birlikte aşağı bakan bir üçgen verir. Köşeler keskindir, kenar çizgisi yoktur.
 
-| Dosya | Boyut | Oran |
-|---|---|---|
-| `kilit/kilit-*` | 1920 × 1080 | Logolar ekranın altın noktası çevresine altın açıyla (137,5°) dizilir ve dışa doğru büyür. |
-| `masaustu/ufak-doseme-*` | 1920 × 1080 | Hücre 60 px, logo 60 / φ = 37 px. Her satır 37 px kayar. |
-| `masaustu/altin-dikdortgen-*` | 1920 × 1080 | Altın dikdörtgen karelere bölünür. Her kare bir öncekinin 1 / φ katıdır. |
-| `masaustu/ucgen-*` | 1920 × 1080 | Üçgenler yukarı ve aşağı bakarak iç içe geçer. Logo, satır yüksekliğinin 1 / √φ katıdır. |
-| `masaustu/buyuk-logo-*` | 1920 × 1080 | Büyük logonun yüksekliği 1080 / φ = 667 px. 24 px'lik hücrelerdeki küçük logolardan oluşur. |
-| `masaustu/buyuklu-kucuklu-*` | 1920 × 1080 | Logoların %61,8'i büyük, %38,2'si küçüktür. |
-| `profil/profil-*` | 1080 × 1080 | Logonun yüksekliği 1080 / φ = 667 px. Daire kırpmaya göre yerleştirilmiştir. |
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 16 73.5 74" fill="#FE6B00">
+  <path d="M8 16 L78.9 16 L53.41 28 L28 28 L33.39 37.43 L22.4 42.6 Z"/>
+  <path d="M81.5 28 L48 90 L28.1 53.2 L39.36 47.88 L48 63 L63.02 36.72 Z"/>
+</svg>
+```
+
+Yerleşimler altın orana (φ = 1,618) göredir:
+
+| Resim | Oran |
+|---|---|
+| `kilit` | Logolar ekranın altın noktası çevresine altın açıyla (137,5°) dizilir ve dışa doğru büyür. |
+| `ucgen` | Üçgenler yukarı ve aşağı bakarak iç içe geçer. Logo, satır yüksekliğinin 1 / √φ katıdır. |
+| `ufak-doseme` | Hücre 60 px, logo 60 / φ = 37 px. Her satır 37 px kayar. |
+| `altin-dikdortgen` | Altın dikdörtgen karelere bölünür. Her kare bir öncekinin 1 / φ katıdır. |
+| `buyuk-logo` | Büyük logonun yüksekliği 1080 / φ = 667 px. 24 px'lik hücrelerdeki küçük logolardan oluşur. |
+| `buyuklu-kucuklu` | Logoların %61,8'i büyük, %38,2'si küçüktür. |
+| `profil` | Logonun yüksekliği 1080 / φ = 667 px. Daire kırpmaya göre yerleştirilmiştir. |
